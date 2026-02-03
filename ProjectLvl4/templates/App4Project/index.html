@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+{% extends "App4Project/base.html" %}
+{% load mycustomfilters %}
+    {% block body_block %}
+        <h1>WELCOME TO THE INDEX PAGE</h1>
+        <h1>{{ text|remove:'hello' }}</h1>
+        <h1>{{ number|add:"100" }}</h1>
+        
+    {% endblock %}

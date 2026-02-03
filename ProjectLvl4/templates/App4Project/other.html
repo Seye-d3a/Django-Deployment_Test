@@ -1,0 +1,6 @@
+<!DOCTYPE html>
+{% extends "App4Project/base.html" %}
+    {% block body_block %}
+        <h1>WELCOME TO THE OTHER PAGE!</h1>
+        <a href="{% url 'App4Project:relative' %}">Return to the relative page</a>
+    {% endblock %}
